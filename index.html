@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Friday - Donde el fuego y el sabor se encuentran</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header>
+        <div class="logo-container">
+            <img src="./logo.png" alt="Chicken Friday Logo" class="logo-img">
+            <div class="logo-text">
+                <div class="logo-line-1">DONDE EL FUEGO</div>
+                <div class="logo-line-2">Chicken</div>
+                <div class="logo-line-3">Friday</div>
+                <div class="logo-line-4">Y EL SABOR</div>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a id="menuBtn">Menú</a></li>
+                <li><a id="infoBtn">Información</a></li>
+                <li><a id="loginBtn">Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Hero con Video - Versión Simplificada -->
+<section class="hero" style="position: relative; height: 80vh; min-height: 600px; display: flex; align-items: center; justify-content: center; text-align: center; background: #521900;">
+    <!-- Video como fondo -->
+    <video autoplay muted loop playsinline style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1;">
+        <source src="video.mp4" type="video/mp4">
+    </video>
+    
+    <!-- Overlay -->
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(82, 25, 0, 0.7), rgba(82, 25, 0, 0.6)); z-index: 2;"></div>
+    
+    <!-- Contenido -->
+    <div style="position: relative; z-index: 3; max-width: 800px; color: white;">
+        <h1 style="font-size: 2.8rem; margin-bottom: 1rem; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);">
+            DONDE EL <span style="color: #ff0000;">FUEGO</span> Y EL <span style="color: #ff0000;">SABOR</span> SE ENCUENTRAN
+        </h1>
+        <p style="font-size: 1.5rem; margin-bottom: 2rem; font-weight: 300;">Descubre nuestro delicioso pollo crujiente con sabores que enamoran</p>
+        <a href="#products" class="btn">Ver Menú</a>
+        <a href="#products" class="btn btn-black">Pedir Ahora</a>
+    </div>
+</section>
+
+    <!-- Sección de Productos -->
+    <h2 class="section-title" id="products">Nuestros Productos</h2>
+    <div class="products">
+        <!-- Producto 1 -->
+        <div class="product-card">
+            <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80')">
+                <div class="product-badge">Nuevo</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">Hamburguesa con filete de pollo</h3>
+                <p class="product-description">100% natural, empanizado y frito al punto, queso derretido, lechuga fresca, tomate y nuestra salsa especial, todo en un suave pan con ajonjolí.</p>
+                <div class="product-price">$14.500</div>
+                <div class="product-actions">
+                    <button class="btn" onclick="addToCart(1)">Agregar al carrito</button>
+                    <button class="btn btn-black" onclick="orderNow(1)">Pedir</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Producto 2 -->
+        <div class="product-card">
+            <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80')">
+                <div class="product-badge">Popular</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">Alitas de pollo</h3>
+                <p class="product-description">¡Crujientes, jugosas y con el sabor que te encanta! Alitas de pollo marinadas y fritas hasta lograr una capa dorada y crujiente, servidas con tu salsa favorita.</p>
+                <div class="product-price">$15.900</div>
+                <div class="product-actions">
+                    <button class="btn" onclick="addToCart(2)">Agregar al carrito</button>
+                    <button class="btn btn-black" onclick="orderNow(2)">Pedir</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Producto 3 - Pollo Asado -->
+        <div class="product-card">
+            <div class="product-image" style="background-image: url('https://cdn.inoutdelivery.com/ppc.inoutdelivery.com/md/1754082014726-COMBO%201-2%20POLLO%20ASADO.png')">
+                <div class="product-badge">Especialidad</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">Pollo Asado</h3>
+                <p class="product-description">Nuestro delicioso pollo asado, marinado con especias secretas y horneado a la perfección. Jugoso por dentro y dorado por fuera. Incluye papas a la francesa y ensalada.</p>
+                <div class="product-price">$22.500</div>
+                <div class="product-actions">
+                    <button class="btn" onclick="addToCart(3)">Agregar al carrito</button>
+                    <button class="btn btn-black" onclick="orderNow(3)">Pedir</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Producto 4 - Carne de Punta Anca -->
+        <div class="product-card">
+            <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80')">
+                <div class="product-badge">Recomendado</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">Carne de Punta Anca</h3>
+                <p class="product-description">Jugosa y tierna carne de punta anca, marinada con nuestras especias secretas y asada a la perfección. Acompañada de papas chorreadas y ensalada fresca.</p>
+                <div class="product-price">$24.900</div>
+                <div class="product-actions">
+                    <button class="btn" onclick="addToCart(4)">Agregar al carrito</button>
+                    <button class="btn btn-black" onclick="orderNow(4)">Pedir</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Inicio de Sesión/Registro -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <h2 class="modal-title">Iniciar Sesión / Registrarse</h2>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+            </div>
+            <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Tu número de teléfono" required>
+            </div>
+            <div class="form-group">
+                <label for="direccion">Dirección</label>
+                <textarea id="direccion" name="direccion" rows="3" placeholder="Tu dirección para entregas" required></textarea>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">Registrarse e Iniciar Sesión</button>
+        </form>
+        <button class="btn" style="width: 100%; margin-top: 0.5rem; background-color: #ddd; color: #333;" onclick="closeModal('loginModal')">Cerrar</button>
+    </div>
+</div>
+
+    <!-- Modal de Información -->
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <h2 class="modal-title">Información</h2>
+            <h3>Visión</h3>
+            <p>Ser la marca líder en comida de pollo crujiente, reconocida por nuestra calidad y sabor inigualable.</p>
+            
+            <h3 style="margin-top: 1.5rem;">Misión</h3>
+            <p>Ofrecer a nuestros clientes productos de la más alta calidad, preparados con ingredientes frescos y recetas únicas que satisfacen todos los paladares.</p>
+            
+            <h3 style="margin-top: 1.5rem;">Historia</h3>
+            <p>Chicken Friday nació en 2015 con la pasión por ofrecer el mejor pollo frito de la ciudad. Desde entonces, hemos crecido manteniendo nuestra calidad y sabor característico.</p>
+            
+            <button class="btn" style="width: 100%; margin-top: 1.5rem;" onclick="closeModal('infoModal')">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- Modal del Carrito -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <h2 class="modal-title">Tu Carrito de Compras</h2>
+            <div id="cartItems">
+                <!-- Los productos del carrito se mostrarán aquí -->
+            </div>
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">$0</span>
+                </div>
+                <button class="btn" style="width: 100%;" onclick="openPaymentModal()">Pagar</button>
+                <button class="btn" style="width: 100%; margin-top: 0.5rem; background-color: #ddd; color: #333;" onclick="closeModal('cartModal')">Seguir Comprando</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Pago -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <h2 class="modal-title">Finalizar Pedido</h2>
+            
+            <div class="form-group">
+                <label for="customerName">Nombre completo</label>
+                <input type="text" id="customerName" placeholder="Ingresa tu nombre completo">
+            </div>
+            
+            <div class="form-group">
+                <label for="customerPhone">Teléfono</label>
+                <input type="tel" id="customerPhone" placeholder="Ingresa tu número de teléfono">
+            </div>
+            
+            <div class="form-group">
+                <label for="deliveryAddress">Dirección de entrega</label>
+                <textarea id="deliveryAddress" rows="3" placeholder="Ingresa la dirección completa para la entrega del pedido"></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="deliveryNotes">Instrucciones adicionales (opcional)</label>
+                <textarea id="deliveryNotes" rows="2" placeholder="Ej: Piso, apartamento, referencia, etc."></textarea>
+            </div>
+            
+            <h3 style="margin: 1.5rem 0 1rem;">Método de pago</h3>
+            <div class="payment-methods">
+                <label class="payment-method" for="nequi">
+                    <input type="radio" id="nequi" name="paymentMethod" value="nequi">
+                    <div class="payment-icon nequi-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div>
+                        <strong>Nequi</strong>
+                        <div style="font-size: 0.9rem; color: #666;">Paga con tu cuenta Nequi</div>
+                    </div>
+                </label>
+                
+                <label class="payment-method" for="cash">
+                    <input type="radio" id="cash" name="paymentMethod" value="cash">
+                    <div class="payment-icon cash-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <div>
+                        <strong>Efectivo</strong>
+                        <div style="font-size: 0.9rem; color: #666;">Paga en efectivo al recibir tu pedido</div>
+                    </div>
+                </label>
+                
+                <label class="payment-method" for="card">
+                    <input type="radio" id="card" name="paymentMethod" value="card">
+                    <div class="payment-icon card-icon">
+                        <i class="far fa-credit-card"></i>
+                    </div>
+                    <div>
+                        <strong>Tarjeta</strong>
+                        <div style="font-size: 0.9rem; color: #666;">Paga con tarjeta de crédito o débito</div>
+                    </div>
+                </label>
+            </div>
+            
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Total a pagar:</span>
+                    <span id="paymentTotal">$0</span>
+                </div>
+                <button class="btn" style="width: 100%;" onclick="processPayment()">Confirmar Pedido</button>
+                <button class="btn" style="width: 100%; margin-top: 0.5rem; background-color: #ddd; color: #333;" onclick="closeModal('paymentModal')">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botón de WhatsApp -->
+    <div class="whatsapp" onclick="openWhatsApp()">
+        <i class="fab fa-whatsapp fa-lg"></i>
+    </div>
+
+    <!-- Botón del Carrito -->
+    <div class="cart" onclick="openCart()">
+        <i class="fas fa-shopping-cart fa-lg"></i>
+        <div class="cart-count" id="cartCount">0</div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="./logo.png" alt="Chicken Friday Logo" class="footer-logo-img">
+                <div class="logo-text">
+                    <div class="logo-line-1">DONDE EL FUEGO</div>
+                    <div class="logo-line-2">Chicken</div>
+                    <div class="logo-line-3">Friday</div>
+                    <div class="logo-line-4">Y EL SABOR</div>
+                </div>
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p>Dirección: Calle Falsa 123, Ciudad</p>
+            <p>Teléfono: +57 123 456 7890</p>
+            <p style="margin-top: 1rem;">Chicken Friday &copy; 2023 - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
